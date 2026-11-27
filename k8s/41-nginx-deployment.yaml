@@ -12,6 +12,8 @@ spec:
       app: nginx
   template:
     metadata:
+      annotations:
+        config-version: "2"
       labels:
         app: nginx
     spec:
